@@ -1,19 +1,19 @@
 {
   "providers": {
     "anonymmail.net": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "issue_number": null,
-      "last_status": "operational"
+      "last_status": "degraded"
     },
     "dispoemail.org": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "issue_number": null,
-      "last_status": "operational"
+      "last_status": "degraded"
     },
     "mail.tm": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "issue_number": null,
-      "last_status": "operational"
+      "last_status": "degraded"
     },
     "noopmail.org": {
       "consecutive_failures": 0,
@@ -21,19 +21,19 @@
       "last_status": "operational"
     },
     "temp-mail.io": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "issue_number": null,
-      "last_status": "operational"
+      "last_status": "degraded"
     },
     "temp.tf": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "issue_number": null,
-      "last_status": "operational"
+      "last_status": "degraded"
     },
     "tempmail.plus": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "issue_number": null,
-      "last_status": "operational"
+      "last_status": "degraded"
     }
   }
 }

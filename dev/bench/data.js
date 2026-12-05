@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796353083874,
+  "lastUpdate": 1796466239463,
   "repoUrl": "https://github.com/stormsia/maily",
   "entries": {
     "Benchmark": [
@@ -16510,6 +16510,133 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00036536193864006165",
             "extra": "mean: 4.898050897297769 msec\nrounds: 185"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "github-actions[bot]",
+            "username": "github-actions[bot]",
+            "email": "github-actions[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "github-actions[bot]",
+            "username": "github-actions[bot]",
+            "email": "github-actions[bot]@users.noreply.github.com"
+          },
+          "id": "4907405315daaf75b0679952d54310b2b3f7e51e",
+          "message": "chore(health): update live provider operational status [skip ci]",
+          "timestamp": "2026-12-05T03:19:14Z",
+          "url": "https://github.com/stormsia/maily/commit/4907405315daaf75b0679952d54310b2b3f7e51e"
+        },
+        "date": 1796466238729,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_crypto_encrypt_1kb",
+            "value": 105816.76326873277,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000027142943498041957",
+            "extra": "mean: 9.450298507622984 usec\nrounds: 737"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_crypto_decrypt_1kb",
+            "value": 107175.76868960755,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000014961417057274926",
+            "extra": "mean: 9.330467252314344 usec\nrounds: 21971"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_random_string",
+            "value": 120803.86892310494,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000015516324800875817",
+            "extra": "mean: 8.277880575468393 usec\nrounds: 29056"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_random_password",
+            "value": 80534.62100791864,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000017939136160044558",
+            "extra": "mean: 12.417020003132242 usec\nrounds: 31895"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_pydantic_message_detail_parse",
+            "value": 789405.1158998029,
+            "unit": "iter/sec",
+            "range": "stddev: 3.4396173815350203e-7",
+            "extra": "mean: 1.266776690267773 usec\nrounds: 25440"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_pydantic_batch_messages_serialize",
+            "value": 7747.765856646507,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000004639556206945921",
+            "extra": "mean: 129.069465766333 usec\nrounds: 4221"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_extract_verification_code",
+            "value": 111729.10824956957,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000023825932786926682",
+            "extra": "mean: 8.950219111802967 usec\nrounds: 55191"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_extract_confirmation_url",
+            "value": 141677.0072071036,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002318204806963238",
+            "extra": "mean: 7.058308329016288 usec\nrounds: 44339"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_authz_parse_scope",
+            "value": 331853.83894995984,
+            "unit": "iter/sec",
+            "range": "stddev: 6.641533052931857e-7",
+            "extra": "mean: 3.0133748133339804 usec\nrounds: 21424"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_authz_secret_sha256",
+            "value": 2092104.3570259449,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000001038408644642038",
+            "extra": "mean: 477.98762840949365 nsec\nrounds: 28614"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_health_endpoint",
+            "value": 368.9667695747205,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005359118308162882",
+            "extra": "mean: 2.710271174698531 msec\nrounds: 166"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_domain_cache_settings",
+            "value": 246.9033491555448,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00023838810356986988",
+            "extra": "mean: 4.050167822430053 msec\nrounds: 214"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_mailboxes_list",
+            "value": 341.85461016386193,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0003458601582695344",
+            "extra": "mean: 2.9252201674877747 msec\nrounds: 203"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_admin_keys_list",
+            "value": 286.03369842099085,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0004899291314426073",
+            "extra": "mean: 3.496091563757559 msec\nrounds: 149"
+          },
+          {
+            "name": "tests/test_benchmarks.py::test_benchmark_client_init",
+            "value": 262.36936157219156,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00019032058832932464",
+            "extra": "mean: 3.8114206400004806 msec\nrounds: 225"
           }
         ]
       }

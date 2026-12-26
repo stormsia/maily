@@ -11,7 +11,7 @@
       "last_status": "operational"
     },
     "mail.tm": {
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "issue_number": 56,
       "last_status": "error_outage"
     },
